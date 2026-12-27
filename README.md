@@ -83,3 +83,9 @@ Check the source scripts for the exact input paths, output paths, and dependenci
 - Automate data loading into BigQuery.
 - Integrate Google Cloud Storage.
 - Add automated data quality tests and pipeline orchestration.
+
+## Live Dashboard
+
+Explore the interactive NYC Taxi Analytics dashboard built using Looker Studio.
+
+**[View the Live Dashboard](https://datastudio.google.com/reporting/02ecb5d8-c413-4652-a107-015a89b75af7)
